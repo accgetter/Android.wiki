@@ -1,9 +1,14 @@
-edit AndroidManifest.xml
+edit build.gradle
 
 ```
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="uplink.admin"
-    android:versionCode="341"
-    android:versionName="3.4.1"
-    >
+android {
+    compileSdkVersion project.androidTargetSdk
+    buildToolsVersion project.androidBuildTools
+    defaultConfig {
+        minSdkVersion 9
+        targetSdkVersion project.androidTargetSdk
+        versionCode 341
+        versionName '3.4.1'
+    }
+...
 ```
